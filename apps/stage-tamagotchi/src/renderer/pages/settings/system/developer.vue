@@ -38,6 +38,12 @@ const menu = computed(() => [
     to: '/devtools/widgets-calling',
   },
   {
+    title: 'Chat Beta (agent-memory)',
+    description: 'Test chat beta page entry',
+    icon: 'i-solar:chat-round-bold-duotone',
+    to: '/devtools/chat-beta',
+  },
+  {
     title: t('tamagotchi.settings.devtools.pages.context-flow.title'),
     description: 'Inspect incoming context updates and outgoing chat stream events',
     icon: 'i-solar:chat-square-call-bold-duotone',

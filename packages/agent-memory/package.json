@@ -1,0 +1,26 @@
+{
+  "name": "@proj-airi/agent-memory",
+  "type": "module",
+  "version": "0.0.1",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts"
+    },
+    "./stores": "./src/stores/index.ts",
+    "./services": "./src/services/index.ts",
+    "./composables": "./src/composables/index.ts",
+    "./presets": "./src/presets/index.ts"
+  },
+  "main": "./src/index.ts",
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "dependencies": {
+    "@xsai/generate-text": "*",
+    "@xsai/shared-chat": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
